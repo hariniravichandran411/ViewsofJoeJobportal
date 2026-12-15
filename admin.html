@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Views of Joe | Admin</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Views of Joe - Admin</h1>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="jobs.html">Jobs</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="container">
+
+    <div id="adminLogin" class="admin-box">
+
+        <h2>Admin Login</h2>
+
+        <label>Username</label>
+        <input type="text" id="adminUsername">
+
+        <label>Password</label>
+        <input type="password" id="adminPassword">
+
+        <button onclick="adminLogin()">Login</button>
+
+        <p id="loginMessage"></p>
+
+    </div>
+
+    <div id="adminPanel" class="admin-box" hidden>
+
+        <h2>Admin Dashboard</h2>
+
+        <p>Manage your job postings here.</p>
+
+        <button onclick="adminLogout()">Logout</button>
+
+        <h3 id="formHeading">Add New Job</h3>
+
+        <form id="jobForm">
+
+            <input type="hidden" id="jobId">
+
+            <label>Job Title</label>
+            <input type="text" id="jobTitle" required>
+
+            <label>Company Name</label>
+            <input type="text" id="companyName" required>
+
+            <label>Location</label>
+            <input type="text" id="jobLocation" required>
+
+            <label>Experience</label>
+            <select id="jobExperience" required>
+                <option value="Fresher">Fresher</option>
+                <option value="Experienced">Experienced</option>
+            </select>
+
+            <label>Salary</label>
+            <input type="text" id="jobSalary">
+
+            <label>Category</label>
+            <select id="jobCategory" required>
+                <option value="IT">IT</option>
+                <option value="Non-IT">Non-IT</option>
+                <option value="Engineering">Engineering</option>
+                <option value="Sales">Sales</option>
+                <option value="HR">HR</option>
+                <option value="Finance">Finance</option>
+            </select>
+
+            <label>Application Link</label>
+            <input type="url" id="applicationLink"
+                   placeholder="https://example.com/apply" required>
+
+            <button type="submit">Save Job</button>
+            <button type="button" onclick="resetJobForm()">Clear Form</button>
+
+        </form>
+
+        <h3>Manage Existing Jobs</h3>
+
+        <div id="adminJobList"></div>
+
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 Views of Joe. All Rights Reserved.</p>
+</footer>
+
+<script src="javascript.js"></script>
+</body>
+</html>

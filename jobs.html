@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Views of Joe | Jobs</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>Views of Joe</h1>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="jobs.html">Jobs</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+        <a href="admin.html">Admin</a>
+    </nav>
+</header>
+
+<section class="page-heading">
+    <h2>Explore Job Opportunities</h2>
+    <p>Find the right opportunity for your career.</p>
+</section>
+
+<section class="container">
+
+    <input type="text" id="jobSearch"
+           placeholder="Search by job title, company or location">
+
+    <select id="categoryFilter">
+        <option value="">All Categories</option>
+        <option value="IT">IT</option>
+        <option value="Non-IT">Non-IT</option>
+        <option value="Engineering">Engineering</option>
+        <option value="Sales">Sales</option>
+        <option value="HR">HR</option>
+        <option value="Finance">Finance</option>
+    </select>
+
+    <select id="experienceFilter">
+        <option value="">All Experience Levels</option>
+        <option value="Fresher">Fresher</option>
+        <option value="Experienced">Experienced</option>
+    </select>
+
+    <div id="allJobs" class="job-container"></div>
+
+</section>
+
+<footer>
+    <p>© 2026 Views of Joe. All Rights Reserved.</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

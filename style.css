@@ -1,0 +1,51 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f6fb;
+    color: #222;
+}
+
+header {
+    background-color: #14213d;
+    color: white;
+    padding: 20px;
+}
+
+header h1 {
+    color: #fca311;
+}
+
+.hero {
+    background-color: #eaf0ff;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+button {
+    background-color: #14213d;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #fca311;
+    color: #14213d;
+}
+
+.job-card {
+    background-color: white;
+    padding: 20px;
+    margin: 15px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+footer {
+    background-color: #14213d;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
